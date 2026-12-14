@@ -38,7 +38,20 @@ utils/        Utilidades de fecha y hora
 4. Escanear el código QR con Expo Go (celular y computadora en la misma red).
 
 ## Capturas de pantalla
-_Agregar aquí las imágenes de Inicio, Tareas, Materias, Horario y formularios._
+<img width="500" height="600" alt="1000095512" src="https://github.com/user-attachments/assets/f11fb204-db21-4b5b-ad0d-b3982784567f" />
+<img width="500" height="600" alt="1000095513" src="https://github.com/user-attachments/assets/34fe4e61-1c01-4608-afae-2755f8e06677" />
+<img width="500" height="600" alt="1000095509" src="https://github.com/user-attachments/assets/e86af3c4-f308-46ae-89c9-9d02cd320433" />
+<img width="500" height="600" alt="1000095511" src="https://github.com/user-attachments/assets/9763b973-59aa-423f-a4e3-1a6376130899" />
+
+
+
 
 ## Equipo
-_Nombres de los integrantes._
+_Diana Lucia Chaidez Puga 
+
+Omar Alexis Molina Espinoza 
+
+Jose Raul Vazquez Zamora
+
+Omar Cardenas Rivas
+
